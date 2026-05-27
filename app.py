@@ -32,7 +32,7 @@ def build_input_df(age, sex, bmi, children, smoker, region):
         }
     )
 st.set_page_config(page_title="Insurance Charges Predictor (Random Forest)", layout="centered")
-st.title("Insurance Charges Predictor - Decision Tree")
+st.title("Insurance Charges Predictor - Random Forest")
 st.write("Predict insurance charges from customer details.")
 
 model = load_model()
